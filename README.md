@@ -71,6 +71,8 @@
 
 - **translate-ru-quintessential-quintuplets-memories-summer** -
   проект перевода визуальной новеллы на русский язык.
+- **translate-ru-quintessential-quintuplets-five-memories** -
+  еще один перевод визуальной новеллы.
 
 ^
 
